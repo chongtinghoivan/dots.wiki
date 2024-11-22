@@ -1,4 +1,5 @@
 ## 23 Nov 2024
+- [Shared my repo "dots" and the idea behind](https://www.linkedin.com/posts/chongtingho_github-is-a-great-tool-i-use-to-motivate-activity-7265769423251091457-kR2D?utm_source=share&utm_medium=member_desktop)
 - [Installed ComfyUI locally; Downloaded some models; Ran the first workflow to generate image](https://www.linkedin.com/posts/chongtingho_ai-aitool-aitoolsintegration-activity-7265762219584356357-TiID?utm_source=share&utm_medium=member_desktop)
 
 ## 22 Nov 2024
