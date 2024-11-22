@@ -1,3 +1,6 @@
+## 23 Nov 2024
+- [Installed ComfyUI locally; Downloaded some models; Ran the first workflow to generate image](https://www.linkedin.com/posts/chongtingho_ai-aitool-aitoolsintegration-activity-7265762219584356357-TiID?utm_source=share&utm_medium=member_desktop)
+
 ## 22 Nov 2024
 - [Developed a Testimonial Collection Google Chrome Extension](https://www.linkedin.com/posts/chongtingho_ai-chromeextension-tooldevelopment-activity-7265699661561098240-StaB?utm_source=share&utm_medium=member_desktop)
 - [Re-learnt some Docker commands using KodeKloud](https://www.linkedin.com/posts/chongtingho_docker-practice-kodekloud-activity-7265518080582127618-LqM6?utm_source=share&utm_medium=member_desktop)
