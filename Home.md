@@ -1,1 +1,1 @@
-Welcome to the dots wiki!
+Welcome to my "Connecting the Dots" wiki!
