@@ -1,4 +1,5 @@
 ## 25 Nov 2024
+- [Backtested 𝗕𝗶𝘁𝗰𝗼𝗶𝗻 𝗦𝗵𝗮𝗿𝗽𝗲 𝗦𝗶𝗴𝗻𝗮𝗹 on Glassnode towards BTC, ETH and SOL](https://www.linkedin.com/posts/chongtingho_quantresearch-backtest-quant-activity-7266817958193094656-7IyD?utm_source=share&utm_medium=member_desktop)
 - [Added 10min param to signal generation. Ran another half day of CrewAI quant execution flow](https://www.linkedin.com/posts/chongtingho_quant-stratgyexecution-cryptoquant-activity-7266802919222460416-qbFF?utm_source=share&utm_medium=member_desktop)
 - [Overnight running of CrewAI quant execution flow running at 2-min interval successfully completed](https://www.linkedin.com/posts/chongtingho_quant-quanttrading-algotrading-activity-7266633786363174912-6oaV?utm_source=share&utm_medium=member_desktop)
 - [Used Suno to replace lyrics of "Happy Birthday Song"](https://www.linkedin.com/posts/chongtingho_suno-ai-lyrics-activity-7266458858095550464-Vw20?utm_source=share&utm_medium=member_desktop)
