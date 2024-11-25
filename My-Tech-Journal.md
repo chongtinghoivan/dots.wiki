@@ -1,4 +1,6 @@
 ## 25 Nov 2024
+- [Added 10min param to signal generation. Ran another half day of CrewAI quant execution flow](https://www.linkedin.com/posts/chongtingho_quant-stratgyexecution-cryptoquant-activity-7266802919222460416-qbFF?utm_source=share&utm_medium=member_desktop)
+- [Overnight running of CrewAI quant execution flow running at 2-min interval successfully completed](https://www.linkedin.com/posts/chongtingho_quant-quanttrading-algotrading-activity-7266633786363174912-6oaV?utm_source=share&utm_medium=member_desktop)
 - [Used Suno to replace lyrics of "Happy Birthday Song"](https://www.linkedin.com/posts/chongtingho_suno-ai-lyrics-activity-7266458858095550464-Vw20?utm_source=share&utm_medium=member_desktop)
 
 ## 23 Nov 2024
